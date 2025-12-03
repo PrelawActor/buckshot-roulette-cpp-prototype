@@ -4,8 +4,8 @@ This is an early prototype made during my learning phase — meant to explore ga
 
 The project includes two versions:
 
-Version 1 → The original prototype (raw, experimental)
-Version 2 → Refactored version with shared shells, cleaner logic & better architecture
+- Version 1 → The original prototype (raw, experimental)
+- Version 2 → Refactored version with shared shells, cleaner logic & better architecture
 
 # Features
 
@@ -29,20 +29,20 @@ Losing a shot reduces lives and updates the console display.
 ✔ Console UI
 
 ASCII-screen updates for:
->lives
->shells
->turn changes
->win/lose messages
+- lives
+- shells
+- turn changes
+- win/lose messages
 
 # How to Run
 Windows:
 
-1) Open the project in CodeBlocks, Visual Studio, or any C++ IDE (Would recommend using codeblocks only till version 2 as the code might crash in other IDEs)
-2)Compile using a modern C++ compiler
-3)Run the executable
+1. Open the project in CodeBlocks, Visual Studio, or any C++ IDE (Would recommend using codeblocks only till version 2 as the code might crash in other IDEs)
+2. Compile using a modern C++ compiler
+3. Run the executable
 
 Requirements:
 
->C++11 or above
->Standard libraries:
+-C++11 or above
+-Standard libraries:
 iostream, thread, chrono, functional, cstdlib, conio.h
