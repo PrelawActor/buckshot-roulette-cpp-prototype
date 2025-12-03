@@ -412,7 +412,7 @@ int main()
     s.startpage();
     if(s.sch==1)
     {
-    //s.loading();
+    s.loading();
     g.initialscreen();
     g.shelldisplay();
     g.breakscreens();
@@ -428,3 +428,4 @@ int main()
         s.credits();
     return 0;
 }
+
